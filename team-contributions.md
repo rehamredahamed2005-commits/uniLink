@@ -18,9 +18,9 @@ Both members participated in the planning, documentation, and development of the
 
 ## Team Reflection
 
-Through this project, we learned how to use GitHub to organize and manage a team project.
-We practiced creating Issues to divide the work into clear tasks.
-Each team member created a separate branch and committed changes.
-We learned how to open Pull Requests and review each other's work.
-The project helped us understand how cloud services can support university learning activities.
-We also improved our teamwork and collaboration skills.
+* Through this project, we learned how to use GitHub to organize and manage a team project.
+* We practiced creating Issues to divide the work into clear tasks.
+* Each team member created a separate branch and committed changes.
+* We learned how to open Pull Requests and review each other’s work.
+* The easiest step for us was creating Issues and organizing the project tasks.
+* The most challenging step was understanding the Pull Request review and merge process.
