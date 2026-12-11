@@ -23,3 +23,9 @@ The proposed service includes:
 - Easy and quick access to educational materials.
 - Better organization of course resources.
 - Improved collaboration and resource sharing among students.
+
+## 5. How UniLink Works
+- Students can access the platform and find their course materials in one place. 
+- They can browse files by course, upload useful study materials and share resources with other students. 
+- This helps keep learning materials organized and easy to access.
+
