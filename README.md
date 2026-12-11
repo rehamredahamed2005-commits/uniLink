@@ -28,4 +28,9 @@ The proposed service includes:
 - Students can access the platform and find their course materials in one place. 
 - They can browse files by course, upload useful study materials and share resources with other students. 
 - This helps keep learning materials organized and easy to access.
-
+  
+## 6. Access and Resource Management
+- Students can access learning materials through a shared online space.
+- Course resources can be organized by subject to make them easier to find.
+- Users should have appropriate permissions to upload, view, and share files.
+- Organizing access helps keep learning resources secure and well managed.
